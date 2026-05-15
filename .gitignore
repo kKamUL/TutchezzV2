@@ -1,0 +1,34 @@
+# --- DEPENDENCIES (Biblioteki) ---
+# Ignoruje foldery z bibliotekami wszędzie
+**/node_modules/
+**/venv/
+**/.venv/
+**/env/
+
+# --- BUILD & CACHE (Pliki tymczasowe) ---
+# Ignoruje pliki budowania i cache Pythona/Next.js
+**/.next/
+**/out/
+**/dist/
+**/build/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# --- SECRETS (Dane wrażliwe) ---
+# Ignoruje wszystkie pliki środowiskowe (klucze API itp.)
+.env
+.env.*
+!.env.example
+
+# --- IDE & SYSTEM ---
+# Ignoruje ustawienia edytorów i śmieci systemowe
+**/.vscode/
+**/.idea/
+**/.DS_Store
+Thumbs.db
+
+# --- LOGS ---
+*.log
+**/npm-debug.log*
+**/yarn-debug.log*
